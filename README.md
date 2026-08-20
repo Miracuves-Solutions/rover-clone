@@ -2,10 +2,10 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxrover.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/rover-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/rover-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/rover-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/rover-clone/#features)
 
-**MXRover** is a production-ready, white-label Rover clone: a complete pet-care service marketplace with owner, walker, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**mxrover** is a production-ready, white-label Rover clone: a complete pet-care service marketplace with owner, walker, and admin panels — delivered with **100% source code ownership** in **6 working days**.
 
 > 🐾 **See it running before you talk to anyone.** Live owner app, walker dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/rover-clone#demo). No sales call required.
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$3,699**, transparent on the [solution page](https://miracuves.com/rover-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$3,699**, transparent on the [solution page](https://miracuves.com/rover-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom pet-care platforms run $60k–$250k and 4–8 months. A proven white-labe
 ## 📚 Resources
 
 - 📖 [Rover Clone — Full Solution Page](https://miracuves.com/rover-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Pet Care App Cost in 2026?](https://miracuves.com/rover-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Rover Clone Script in 2026](https://miracuves.com/rover-clone/blog/) features, pricing & launch guide
-- 🧠 [GPS Walk Reports: The Retention Mechanic for Rover-Style Apps](https://miracuves.com/rover-clone/blog/) live walks, photo reports
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/rover-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Pet Care App Cost in 2026?](https://miracuves.com/rover-clone#features) pricing breakdown & what's included
+- 📝 [Best Rover Clone Script in 2026](https://miracuves.com/rover-clone#features) features, pricing & launch guide
+- 🧠 [GPS Walk Reports: The Retention Mechanic for Rover-Style Apps](https://miracuves.com/rover-clone#features) live walks, photo reports
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/rover-clone#faq) every claim we make, verified
+- 💻 [Rover Clone — Technical Stack](https://miracuves.com/rover-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Rover Clone — How It Works / User Flow](https://miracuves.com/rover-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom pet-care platforms run $60k–$250k and 4–8 months. A proven white-labe
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/rover-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/rover-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: rover clone, rover clone script, pet care, dog walking, pet sitting, white label Rover, pet marketplace, Flutter pets, Node.js pet care*
 
@@ -106,7 +108,7 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Rover Clone
-{MX_NAME}         MXRover
+{MX_NAME}         mxrover
 {CATEGORY}        Pet Care Service Marketplace Platform
 {DEMO_WEB}        mxrover.mimeld.com
 {PRICE}           $3,699
